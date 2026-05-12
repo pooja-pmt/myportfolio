@@ -366,7 +366,7 @@ strong { font-weight: 700; }
 .edu-info span { font-size: 0.82rem; color: var(--txt2); }
 .edu-gpa { font-weight: 700; color: var(--green) !important; font-size: 0.8rem !important; }
 .about-r { display: flex; flex-direction: column; gap: 20px; }
-.sk-group { }
+
 .sk-group h4 {
   display: flex; align-items: center; gap: 8px;
   font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase;
